@@ -1,0 +1,7 @@
+# Java / NetBeans
+build/
+*.class
+nbproject/private/
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
