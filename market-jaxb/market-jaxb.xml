@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:market xmlns:ns2="com.vogella.xml.jaxb.gradle.model">
+    <productList>
+        <product>
+            <name>Manzana</name>
+            <type>Fruta</type>
+            <stock>67</stock>
+        </product>
+        <product>
+            <name>El Señor de los Anillos</name>
+            <type>Libro</type>
+            <stock>30</stock>
+        </product>
+        <product>
+            <name>Guantes de Plástico</name>
+            <type>Limpieza</type>
+            <stock>54</stock>
+        </product>
+        <product>
+            <name>Pizza de Atún</name>
+            <type>Comida Preparada</type>
+            <stock>70</stock>
+        </product>
+    </productList>
+    <location>Las Palmas</location>
+    <name>HiperDino</name>
+</ns2:market>

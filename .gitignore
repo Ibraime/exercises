@@ -5,3 +5,10 @@ nbproject/private/
 # Python / Jupyter
 .ipynb_checkpoints/
 __pycache__/
+# Java / Maven / Eclipse
+target/
+.classpath
+.project
+.settings/
+# db4o database created by color-change/src/DataCreation.java
+*.db4o
